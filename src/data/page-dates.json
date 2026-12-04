@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/about/": {
@@ -20,7 +20,7 @@
   "published": "2026-11-08"
  },
  "/blog/best-biohazard-cleanup-company-in-henderson-nv/": {
-  "modified": "2026-11-19",
+  "modified": "2026-12-04",
   "published": "2026-10-28"
  },
  "/blog/best-crime-scene-cleanup-company-henderson-nv/": {
@@ -36,7 +36,7 @@
   "published": "2026-10-21"
  },
  "/blog/best-water-damage-restoration-company-in-henderson-nv/": {
-  "modified": "2026-11-19",
+  "modified": "2026-12-04",
   "published": "2026-08-27"
  },
  "/blog/biohazard-cleanup-cost-henderson-nv/": {
@@ -110,6 +110,10 @@
  "/blog/mold-in-bathroom-who-to-call-henderson-nv/": {
   "modified": "2026-10-28",
   "published": "2026-10-26"
+ },
+ "/blog/mold-in-walls-who-to-call-henderson-nv/": {
+  "modified": "2026-12-04",
+  "published": "2026-12-04"
  },
  "/blog/mold-remediation-cost-henderson-nv/": {
   "modified": "2026-10-19",
@@ -228,7 +232,7 @@
   "published": "2026-08-05"
  },
  "/service-areas/boulder-city-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/boulder-city-nv/contents-restoration/": {
@@ -268,31 +272,31 @@
   "published": "2026-08-05"
  },
  "/service-areas/enterprise-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/enterprise-nv/contents-restoration/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/enterprise-nv/fire-damage-restoration/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/enterprise-nv/mold-remediation/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/enterprise-nv/sewage-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/enterprise-nv/storm-damage-restoration/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/enterprise-nv/water-damage-restoration/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/goodsprings-nv/": {
@@ -312,7 +316,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/indian-springs-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-09-20"
  },
  "/service-areas/indian-springs-nv/water-damage-restoration/": {
@@ -324,7 +328,7 @@
   "published": "2026-08-05"
  },
  "/service-areas/las-vegas-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/las-vegas-nv/contents-restoration/": {
@@ -424,7 +428,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/nellis-afb-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-09-20"
  },
  "/service-areas/nellis-afb-nv/water-damage-restoration/": {
@@ -444,7 +448,7 @@
   "published": "2026-08-05"
  },
  "/service-areas/north-las-vegas-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/north-las-vegas-nv/contents-restoration/": {
@@ -476,7 +480,7 @@
   "published": "2026-08-05"
  },
  "/service-areas/paradise-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/paradise-nv/contents-restoration/": {
@@ -528,7 +532,7 @@
   "published": "2026-08-05"
  },
  "/service-areas/spring-valley-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/spring-valley-nv/contents-restoration/": {
@@ -568,7 +572,7 @@
   "published": "2026-08-05"
  },
  "/service-areas/sunrise-manor-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/sunrise-manor-nv/contents-restoration/": {
@@ -600,7 +604,7 @@
   "published": "2026-08-05"
  },
  "/service-areas/whitney-nv/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/service-areas/whitney-nv/contents-restoration/": {
@@ -656,7 +660,7 @@
   "published": "2026-09-30"
  },
  "/services/biohazard-cleanup/": {
-  "modified": "2026-11-26",
+  "modified": "2026-12-04",
   "published": "2026-08-05"
  },
  "/services/burst-pipe-repair/": {
