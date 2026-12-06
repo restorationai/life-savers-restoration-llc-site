@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact Life Savers Restoration LLC | 24/7 Restoration in Henderson"
-h1: "Contact Life Savers Restoration LLC"
+h1: "Contact Life Savers Restoration"
 meta_description: "Call (702) 845-1325 for 24/7 emergency restoration in Henderson and surrounding areas. Free estimates. Direct insurance billing."
 primary_keyword: "life savers restoration llc contact"
 secondary_keywords: ["restoration company contact", "24/7 restoration phone", "emergency restoration near me"]
