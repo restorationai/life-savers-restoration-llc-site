@@ -1,8 +1,8 @@
 ---
 archetype: "service-landing"
-title: "24/7 Emergency Fire Damage Restoration in Henderson | Life Savers Restoration LLC"
+title: "Fire Damage Restoration and Smoke Cleanup in Henderson"
 h1: "24/7 Emergency Fire Damage Restoration in Henderson"
-meta_description: "24/7 emergency fire damage restoration in Henderson and surrounding areas. IICRC-certified, insurance billing accepted. Call (702) 845-1325."
+meta_description: "Fire damage restoration in Henderson from an IICRC certified team. Soot cleanup, smoke odor removal, repairs, and help with your insurance claim, 24/7."
 primary_keyword: "fire damage restoration henderson"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"

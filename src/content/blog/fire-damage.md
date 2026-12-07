@@ -1,8 +1,8 @@
 ---
 archetype: "blog-post"
-title: "Fire Damage: What to Do in the First 48 Hours After a House Fire"
+title: "Fire Damage in Henderson: What to Do in the First 48 Hours"
 h1: "Fire Damage: What to Do in the First 48 Hours After a House Fire"
-meta_description: "Fire damage restoration covers soot removal, smoke odor treatment, and structural repair after a house fire. Here's what to do first, what insurance typically covers, and how the process works."
+meta_description: "Fire damage in your Henderson home? See the first steps to take, what insurance usually covers, and how soot and smoke odor cleanup works."
 primary_keyword: "Fire Damage"
 secondary_keywords: []
 search_intent: "commercial"
