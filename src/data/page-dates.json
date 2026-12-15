@@ -275,6 +275,14 @@
   "modified": "2026-12-06",
   "published": "2026-08-05"
  },
+ "/service-areas/bunkerville-nv/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/bunkerville-nv/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/cal-nev-ari-nv/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -394,6 +402,22 @@
  "/service-areas/laughlin-nv/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-21"
+ },
+ "/service-areas/mesquite-nv/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/mesquite-nv/contents-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/mesquite-nv/storm-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/mesquite-nv/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/moapa-town-nv/": {
   "modified": "2026-12-06",
