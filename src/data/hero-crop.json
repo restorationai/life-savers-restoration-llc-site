@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "740c43a1a7b41d3b37b364b6e5ef158c5dcca4836b96dcc7c9870a7d27e493f6",
+  "subject": "company box truck and van with logos",
+  "box": [
+    0.1388,
+    0.3309,
+    0.8871,
+    0.7989
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    401,
+    45,
+    1376,
+    767
+  ],
+  "keep_top": 0.8
+}
