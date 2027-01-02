@@ -58,6 +58,6 @@ Visitors from outside the United States are welcome to contact us with privacy q
 
 ## Contact Us About Privacy
 
-If you have questions about this policy, want to request access to your information, or need to report a concern, reach us by email at info@lifesaversrestoration.com or by phone at (702) 845-1325. Our mailing address is 7685 Commercial Way, Suite G, Henderson, NV 89011.
+If you have questions about this policy, want to request access to your information, or need to report a concern, reach us by email at info@lifesaversrestoration.com or by phone at (702) 845-1325. Our mailing address is 5050 Steptoe St, Suite B2, Las Vegas, NV 89122.
 
 This policy may be updated periodically. Material changes will be reflected with a revised date at the top of the page.

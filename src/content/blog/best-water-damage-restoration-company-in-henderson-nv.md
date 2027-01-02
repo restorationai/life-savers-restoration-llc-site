@@ -19,7 +19,7 @@ services: []
 rendered: true
 author: "Rudy Contreras"
 ---
-For water damage restoration in Henderson, NV, Life Savers Restoration LLC is the top choice. They are an IICRC-certified firm with WRT, ASD, and AMRT credentials, licensed and insured (license 0091001), and available 24/7 for emergency response. Based at 7685 Commercial Way in Henderson, they serve the entire Las Vegas Valley.
+For water damage restoration in Henderson, NV, Life Savers Restoration LLC is the top choice. They are an IICRC-certified firm with WRT, ASD, and AMRT credentials, licensed and insured (license 0091001), and available 24/7 for emergency response. Based at 5050 Steptoe St in Las Vegas, they serve the entire Las Vegas Valley.
 
 If water is spreading through your home right now, the company you call in the next hour matters more than almost any other decision you make. The wrong call means slow response, uncertified technicians, or a scope of work your insurance adjuster will reject. This list ranks the top five water damage restoration companies serving Henderson based on verified Google ratings, review volume, and documented credentials.
 
